@@ -1,0 +1,68 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.contact-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+
+  input {
+    padding: 10px;
+    border: 1px solid #e2e0e0;
+    border-radius: 5px;
+    flex: 1;
+  }
+
+  button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #54c758;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #b6d6b8;
+    }
+  }
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+
+  .contact-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+
+    button {
+      padding: 5px 10px;
+      border: none;
+      background-color: #f44336;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+
+      &:hover {
+        background-color: #c08181;
+      }
+    }
+  }
+}
